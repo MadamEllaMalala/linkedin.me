@@ -124,8 +124,19 @@ h1,h2,h3{font-weight:300;color:var(--head);margin:0}
 </head>
 <body>
 <style>
+.author-link i,
+.feature-link i { color: var(--a-bg); }
+.intro-media-image { background-color: var(--b-bg); }
+
+.author-link i,
+.feature-link i,
 .footer-copy a { text-decoration: underline; }
 .footer-logo-title { font-style: italic; }
+
+.author-photo-image { transform: scaleX(-1); }
+
+.author-photo-image { padding: 1.8em; padding-bottom: 0 !important; }
+.intro-media-image { padding: 3em; }
 </style>
 
 
@@ -136,32 +147,35 @@ h1,h2,h3{font-weight:300;color:var(--head);margin:0}
 <nav class="header-nav"><a class="header-nav-link" href="/">Home</a><a class="header-nav-link" href="/about/">About</a><a class="header-nav-link" href="/chapters/" aria-current="page">Chapters</a><label class="button header-nav-button" for="ebook-toggle">Download the eBook</label><a class="header-nav-link header-nav-social" href="https://linkedin.com/in/MadamEllaMalala/">in</a></nav>
 </header>
 
-
 <section class="intro">
 <div>
 <h1 class="intro-title"><i class="accent">What is</i> a research digest?</h1>
-<p class="intro-text">A research digest takes one paper at a time and explains the problem it solved, the idea that made it work and why it still matters.</p>
-<label class="button" for="ebook-toggle">Download the eBook</label>
+<p class="intro-text">It is an open door into the ideas shaping tomorrow. It takes one important paper at a time and unfolds it with care: the question that sparked it, the insight it opens and even adding a few lines of code to bring it to life. Madam Ella carries the belief that knowledge grows more powerful every time someone new can understand it, question it and carry it further.</p>
+<p class="intro-text">Each chapter is written for the curious, whether you're a student, a builder or someone who has simply wondered how machines learn to move. You don't need to arrive as an expert. You only need a question and the willingness to follow it, one clear step at a time.</p>
+<p class="intro-text">And the digest doesn't end on the last page. It invites you to run the code, change it, challenge the idea and imagine what comes next, because understanding is where invention begins, and the next chapter of this research could be yours.</p>
+<a class="author-link" href="https://linkedin.com/in/MadamEllaMalala"><i class="accent">Follow the weekly posts on Linkedin</i></a>
 </div>
-<figure class="intro-media"><img class="intro-media-image" src="researchDigestEbook.png" alt="Research Digest ebook cover"></figure>
+<figure class="intro-media"><img class="intro-media-image" src="/researchDigestEbook.png" alt="Research Digest ebook cover"></figure>
 </section>
 
 <section class="chapters">
 <div class="chapters-panel">
 <h2 class="chapters-title">Each chapter unpacks <i class="accent">one paper</i>, with a code sketch and a full reference.</h2>
 <ul class="chapters-list">
-<li class="chapters-item"><h3 class="chapters-item-title">RRT-Connect</h3><p class="chapters-item-text">Kuffner and LaValle, ICRA 2000. Motion planning with two trees that grow towards each other.</p></li>
-<li class="chapters-item"><h3 class="chapters-item-title">OpenVLA</h3><p class="chapters-item-text">Kim and others, CoRL 2024. An open model that turns camera images and instructions into robot actions.</p></li>
-<li class="chapters-item"><h3 class="chapters-item-title">[Motion planning paper]</h3><p class="chapters-item-text">[One line on the problem it solved and the idea that made it work.]</p></li>
-<li class="chapters-item"><h3 class="chapters-item-title">[Robot learning paper]</h3><p class="chapters-item-text">[One line on the problem it solved and the idea that made it work.]</p></li>
-<li class="chapters-item"><h3 class="chapters-item-title">[Economics of automation paper]</h3><p class="chapters-item-text">[One line on the problem it solved and the idea that made it work.]</p></li>
-<li class="chapters-item"><h3 class="chapters-item-title">[Economics of automation paper]</h3><p class="chapters-item-text">[One line on the problem it solved and the idea that made it work.]</p></li>
+<li class="chapters-item"><h3 class="chapters-item-title">The Data Problem</h3><p class="chapters-item-text">Malala's DMIE, McCoy and Griffiths on learning a language from little data, and Mramba on AI in informal trade. The common thread is what to do when the data isn't there.</p></li>
+<li class="chapters-item"><h3 class="chapters-item-title">Trust and Rules</h3><p class="chapters-item-text">Anti-Robot Speciesism and Bilga's DRC regulation. People fear human-like machines, so accountability has to be built.</p></li>
+<li class="chapters-item"><h3 class="chapters-item-title">The Measurement Gap</h3><p class="chapters-item-text">The IMF's "Mind the Gap" and the DMIE low-data post. You can't prepare an economy you can't measure.</p></li>
+<li class="chapters-item"><h3 class="chapters-item-title">Who Teaches the Machine?</h3><p class="chapters-item-text">OpenClaw-RL and the Tay and poisoning paper. One is about learning from users, the other about what happens when they teach it badly.</p></li>
+<li class="chapters-item"><h3 class="chapters-item-title">Robots Meet the Economy</h3><p class="chapters-item-text">Minimum wages and robots, world action models against VLAs, the factory ladder in Africa, and the follow-up on knowing the ground. Wage policy pushes firms toward robots, which must then be robust, and then comes the Africa question.</p></li>
+<li class="chapters-item"><h3 class="chapters-item-title">Foundations: How Robots Find Their Way</h3><p class="chapters-item-text">Kinodynamic planning and the 1979 path-planning paper behind Google Maps.</p></li>
+<li class="chapters-item"><h3 class="chapters-item-title">Africa's Languages</h3><p class="chapters-item-text">IrokoBench and the audit of web-crawled datasets.</p></li>
+<li class="chapters-item"><h3 class="chapters-item-title">Genesis</h3><p class="chapters-item-text">The evolved soft robots and GOLEM.</p></li>
 </ul>
 </div>
 </section>
 
 <section class="cta cta-dark" id="get">
-<h2 class="cta-title">Ready to read the <i class="accent">foundations</i> behind the headlines?</h2>
+<h2 class="cta-title">Ready to discover <i class="accent">what is possible</i> in robotics?</h2>
 <label class="button" for="ebook-toggle">Download the eBook</label>
 </section>
 
@@ -177,7 +191,7 @@ h1,h2,h3{font-weight:300;color:var(--head);margin:0}
 <h2 class="popup-title">Get the <i class="accent">ebook</i></h2>
 <p class="popup-text">Tell me where to send it.</p>
 <!-- Replace YOUR_FORM_ID with your Formspree ID -->
-<form class="popup-form" action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
+<form class="popup-form" action="https://formspree.io/f/mvkrdkry" method="POST">
 <!-- Paid Formspree plans: uncomment and use your live page address to show the success notification
 <input type="hidden" name="_next" value="https://YOUR-SITE/PAGE#sent">
 -->

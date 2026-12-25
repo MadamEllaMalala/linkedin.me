@@ -66,13 +66,14 @@ h1,h2,h3{font-weight:300;color:var(--head);margin:0}
 
 .author{display:grid;grid-template-columns:35% 1fr;gap:7%;align-items:center;padding:4% 5% 7%}
 .author-photo,.intro-media{position:relative;margin:0;min-height:18em}
-.author-photo-image,.intro-media-image{display:block;width:100%;height:auto}
+.author-photo-image,.intro-media-image{display:block;width:100%;height:auto;background:var(--a-bg)}
 .author-photo::after{position:absolute;left:-12%;bottom:-12%;width:36%;aspect-ratio:1}
 .author-name{font-size:250%;margin:2% 0}
 .drives{display:grid;grid-template-columns:1fr 1fr;gap:3% 10%;padding:4% 5% 6%}
 .drives-title{font-size:220%}
 .drives-quote{margin:0;font:italic 400 145%/1.35 "Cormorant Garamond",Georgia,serif}
-.drives-quote:nth-of-type(even){margin-top:15%}
+.drives-quote{margin-top:15%}
+.drives-quote:nth-of-type(even){//margin-top:0}
 
 .intro{display:grid;grid-template-columns:1fr 40%;gap:10%;align-items:center;padding:4% 5% 7%}
 .intro-title{font-size:250%;line-height:1.25}
@@ -115,7 +116,6 @@ h1,h2,h3{font-weight:300;color:var(--head);margin:0}
 .feature::before{display:none}
 .feature-stack{min-height:30em}
 .author-photo,.intro-media{margin:0 8% 5%}
-.drives-quote:nth-of-type(even){margin-top:0}
 .cta::after{right:-22%;top:auto;bottom:-8%;width:64%;opacity:.28;transform:none}
 .chapters-item{grid-template-columns:8% 1fr}
 .chapters-item-text{grid-column:2}
@@ -124,8 +124,17 @@ h1,h2,h3{font-weight:300;color:var(--head);margin:0}
 </head>
 <body>
 <style>
+.author-link i,
+.feature-link i { color: var(--a-bg); }
+
+.author-link i,
+.feature-link i,
 .footer-copy a { text-decoration: underline; }
 .footer-logo-title { font-style: italic; }
+
+.author-photo-image { transform: scaleX(-1); }
+
+.author-photo-image { padding: 1.8em; padding-bottom: 0 !important; }
 </style>
 
 <header class="header">
@@ -137,25 +146,29 @@ h1,h2,h3{font-weight:300;color:var(--head);margin:0}
 
 
 <section class="author">
-<figure class="author-photo"><img class="author-photo-image" src="researchDigestElla.png" alt="Ella"></figure>
+<figure class="author-photo"><img class="author-photo-image" src="/researchDigestElla.png" alt="Ella"></figure>
 <div class="author-copy">
 <p class="author-tag">Meet your author</p>
-<h1 class="author-name"><i class="accent">Ella</i> [Surname]</h1>
-<p class="author-text">[Your background in two or three sentences: what you studied, what you build, and why you read robotics and AI research.]</p>
-<a class="author-link" href="#"><i class="accent">Learn more about Ella on her LinkedIn profile.</i></a>
+<h1 class="author-name"><i class="accent">Madam Ella Malala</i><!-- Malala--></h1>
+<p class="author-text">Madam Ella is a Computational Researcher with years of experience across software engineering, data analytics and robotics research. She moves between theory and practice, turning questions about how machines move and learn into code that can be tested.</p>
+<p class="author-text">Her engineering work spans apps, websites, games and AI tools, many shaped around real problems, from TaxiMata for South Africa's taxi industry to a Gender Pay Gap Calculator. In robotics, she has served as a contract researcher for the Goethe Institut, with interests in motion planning, robot learning and the economics of automation. That research carries into the classroom and the community, where she mentors students, helps schools strengthen their STEM programmes and works to bring more girls into the field.</p>
+<a class="author-link" href="https://linkedin.com/in/MadamEllaMalala"><i class="accent">Connect with Ella on Linkedin</i></a>
 </div>
 </section>
 
 <section class="drives">
 <h2 class="drives-title">What <i class="accent">drives</i> me…</h2>
-<p class="drives-quote">I want the ideas behind the headlines to be readable by anyone who is curious.</p>
-<p class="drives-quote">A paper makes more sense once you can see its idea as a few lines of code.</p>
-<p class="drives-quote">Every claim should lead back to a source you can read for yourself.</p>
-<p class="drives-quote">[A line about where you come from and how it shapes the way you explain things.]</p>
+<p class="drives-quote">(1) "As a robotics professor, it is the passion to make hard science feel within reach of anyone curious enough to try.</p>
+<p class="drives-quote">(2) No one should be turned away by a wall of symbols. Behind every equation is a question someone once wondered about, and behind every breakthrough, a first confused attempt.</p>
+<p class="drives-quote">(3) So I take big ideas apart until they can be held, tested and played with: a diagram here, a few lines of code there, until "this isn't for me" becomes "wait, I can do this".</p>
+<p class="drives-quote">(4) Because curiosity lives everywhere, and the next great idea may come from someone who has only just been let in."</p>
+<p class="drives-quote"></p>
+<p class="drives-quote"></p>
+<p class="drives-quote">Signed, Madam Ella Malala</p>
 </section>
 
 <section class="cta" id="get">
-<h2 class="cta-title">Ready to read the <i class="accent">foundations</i> behind the headlines?</h2>
+<h2 class="cta-title">Ready to discover <i class="accent">what is possible</i> in robotics?</h2>
 <label class="button" for="ebook-toggle">Download the eBook</label>
 </section>
 
@@ -171,7 +184,7 @@ h1,h2,h3{font-weight:300;color:var(--head);margin:0}
 <h2 class="popup-title">Get the <i class="accent">ebook</i></h2>
 <p class="popup-text">Tell me where to send it.</p>
 <!-- Replace YOUR_FORM_ID with your Formspree ID -->
-<form class="popup-form" action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
+<form class="popup-form" action="https://formspree.io/f/mvkrdkry" method="POST">
 <!-- Paid Formspree plans: uncomment and use your live page address to show the success notification
 <input type="hidden" name="_next" value="https://YOUR-SITE/PAGE#sent">
 -->

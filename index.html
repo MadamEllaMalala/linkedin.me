@@ -124,8 +124,17 @@ h1,h2,h3{font-weight:300;color:var(--head);margin:0}
 </head>
 <body>
 <style>
+.author-link i,
+.feature-link i { color: var(--a-bg); }
+
+.author-link i,
+.feature-link i,
 .footer-copy a { text-decoration: underline; }
 .footer-logo-title { font-style: italic; }
+
+.author-photo-image { transform: scaleX(-1); }
+
+.author-photo-image { padding: 1.8em; padding-bottom: 0 !important; }
 </style>
 
 <header class="header">
@@ -149,10 +158,10 @@ h1,h2,h3{font-weight:300;color:var(--head);margin:0}
 <section class="feature" id="about">
 <div class="feature-stack">
 <div class="feature-card feature-card-book">
-	<img src="researchDigestEbook.png" class="feature-card-image" alt="" />
+	<img src="/researchDigestEbook.png" class="feature-card-image" alt="" />
 </div>
 <div class="feature-card feature-card-author">
-	<img src="researchDigestElla.png" class="feature-card-image" alt="" />
+	<img src="/researchDigestElla.png" class="feature-card-image" alt="" />
 </div>
 <!--
 <div class="feature-card feature-card-book"><small>Sample chapter · Motion planning</small><h3>RRT-Connect: An Efficient Approach to Single-Query Path Planning</h3><p>Kuffner &amp; LaValle · ICRA 2000</p></div>
@@ -164,15 +173,14 @@ h1,h2,h3{font-weight:300;color:var(--head);margin:0}
 <p class="feature-text">Each chapter takes a single paper, from RRT-Connect to OpenVLA, and explains the problem it solved, the idea that made it work and why it still matters.</p>
 <p class="feature-text">Chapters are grouped by theme: motion planning, robot learning and the economics of automation. Every one ends with a code sketch and a full reference, so you can go on to read the original.</p>
 
-<label class="button" for="ebook-toggle">Download the eBook</label>
+<a class="feature-link" href="https://linkedin.com/in/MadamEllaMalala"><i class="accent">Connect with Ella on Linkedin</i></a>
 </div>
 </section>
 
 <section class="cta" id="get">
-<h2 class="cta-title">Ready to read the <i class="accent">foundations</i> behind the headlines?</h2>
-<!--
+<h2 class="cta-title">Ready to discover <i class="accent">what is possible</i> in robotics?</h2>
+
 <label class="button" for="ebook-toggle">Download the eBook</label>
--->
 </section>
 
 <footer class="footer">
@@ -187,7 +195,7 @@ h1,h2,h3{font-weight:300;color:var(--head);margin:0}
 <h2 class="popup-title">Get the <i class="accent">ebook</i></h2>
 <p class="popup-text">Tell me where to send it.</p>
 <!-- Replace YOUR_FORM_ID with your Formspree ID -->
-<form class="popup-form" action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
+<form class="popup-form" action="https://formspree.io/f/mvkrdkry" method="POST">
 <!-- Paid Formspree plans: uncomment and use your live page address to show the success notification
 <input type="hidden" name="_next" value="https://YOUR-SITE/PAGE#sent">
 -->
